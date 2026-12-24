@@ -14,14 +14,17 @@
 
 ### About Me
 
-- 📍 Based in **Hyderabad, Sindh, Pakistan**
+- 📍 Based in **Hyderabad / Jamshoro, Sindh, Pakistan**
 - 🛡️ Currently working on **Information Security**, **Network Diagnostics**, and **Web3 Vaults**
 - ⛓️ Exploring **Blockchain Architecture**, **Decentralized Storage**, and **Applied Cryptography**
 - ⚙️ Backend & Full-Stack experience in **Python**, **PHP / Laravel**, **MySQL**, and **JavaScript**
 - 🎨 Passionate about clean **UI/UX Design (Figma)** and **Python Tkinter** desktop tooling
 - 💬 Ask me about **Python, Cybersecurity, Kali Linux, Blockchain, Laravel, Networking**
 - 📫 Email: [kinzapython@gmail.com](mailto:kinzapython@gmail.com)
-- 🔗 LinkedIn: [linkedin.com/in/kinza099](https://www.linkedin.com/in/kinza099/)
+- 📱 Phone: `+92 319 4758534`
+- 🌐 Portfolio: [kinza099.github.io/portfolio_kinza](https://kinza099.github.io/portfolio_kinza)
+- 🔗 LinkedIn: [linkedin.com/in/kinza-bughio-782777279](https://www.linkedin.com/in/kinza-bughio-782777279)
+- 🏅 Credly: [credly.com/users/kinza-bughio](https://www.credly.com/users/kinza-bughio)
 
 ---
 
@@ -135,17 +138,20 @@ Interactive Python utility converting written text into spoken audio output with
 ### 🤝 Connect with Me
 
 <p>
-  <a href="https://www.linkedin.com/in/kinza099/">
+  <a href="https://www.linkedin.com/in/kinza-bughio-782777279">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://kinza099.github.io/portfolio_kinza">
+    <img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=googlechrome&logoColor=22D3EE" alt="Portfolio" />
+  </a>
+  <a href="https://www.credly.com/users/kinza-bughio">
+    <img src="https://img.shields.io/badge/Credly-FF6B00?style=for-the-badge&logo=credly&logoColor=white" alt="Credly" />
   </a>
   <a href="mailto:kinzapython@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
   <a href="https://app.hackthebox.com/">
     <img src="https://img.shields.io/badge/HackTheBox-141D2B?style=for-the-badge&logo=hackthebox&logoColor=9FEF00" alt="HackTheBox" />
-  </a>
-  <a href="https://twitter.com/">
-    <img src="https://img.shields.io/badge/Twitter-000000?style=for-the-badge&logo=x&logoColor=white" alt="Twitter" />
   </a>
 </p>
 
