@@ -1,76 +1,100 @@
 <div align="center">
 
-<!-- Pitch-Dark Stealth Cyber Animated Banner -->
 <img src="./banner.gif" alt="Kinza Bughio - Cybersecurity, Blockchain & Engineering" width="100%" />
 
-<br/><br/>
+# Hi, I'm Kinza Bughio
 
-<!-- Stealth Cyber Typing SVG -->
-<a href="https://github.com/kinza099">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2600&pause=900&color=22D3EE&center=true&vCenter=true&width=780&lines=Kinza+Bughio+%E2%80%94+Cybersecurity+Analyst;Blockchain+%26+Web3+%E2%80%A2+Python+%E2%80%A2+PHP+%2F+Laravel;Securing+Networks+%26+Building+Decentralized+Systems" alt="Typing SVG" />
-</a>
+### Cybersecurity Analyst · Blockchain & Web3 Builder · Python & Laravel Developer
 
-<br/>
-
-<!-- Pitch-Dark Cyber Social Bar -->
-<p>
-  <a href="mailto:kinzapython@gmail.com">
-    <img src="https://img.shields.io/badge/Email-kinzapython%40gmail.com-0A0E16?style=for-the-badge&logo=gmail&logoColor=22D3EE" alt="Email" />
-  </a>
-  <a href="https://www.linkedin.com/in/kinza099/">
-    <img src="https://img.shields.io/badge/LinkedIn-kinza099-0A0E16?style=for-the-badge&logo=linkedin&logoColor=22D3EE" alt="LinkedIn" />
-  </a>
-  <a href="https://twitter.com/">
-    <img src="https://img.shields.io/badge/Twitter-Follow-0A0E16?style=for-the-badge&logo=x&logoColor=10B981" alt="Twitter" />
-  </a>
-  <a href="https://app.hackthebox.com/">
-    <img src="https://img.shields.io/badge/HackTheBox-Cyber_Lab-0A0E16?style=for-the-badge&logo=hackthebox&logoColor=10B981" alt="HackTheBox" />
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=kinza099&label=Views&color=0A0E16&style=for-the-badge" alt="Profile Views" />
-</p>
+*Building systems where security, blockchain, and clean engineering converge.*
 
 </div>
 
 ---
 
-### 🛡️ Cyber Command — Profile & Telemetry
+### About Me
+
+- 📍 Based in **Hyderabad, Sindh, Pakistan**
+- 🛡️ Currently working on **Information Security**, **Network Diagnostics**, and **Web3 Vaults**
+- ⛓️ Exploring **Blockchain Architecture**, **Decentralized Storage**, and **Applied Cryptography**
+- ⚙️ Backend & Full-Stack experience in **Python**, **PHP / Laravel**, **MySQL**, and **JavaScript**
+- 🎨 Passionate about clean **UI/UX Design (Figma)** and **Python Tkinter** desktop tooling
+- 💬 Ask me about **Python, Cybersecurity, Kali Linux, Blockchain, Laravel, Networking**
+- 📫 Email: [kinzapython@gmail.com](mailto:kinzapython@gmail.com)
+- 🔗 LinkedIn: [linkedin.com/in/kinza099](https://www.linkedin.com/in/kinza099/)
+
+---
+
+### 🚀 Flagship Projects & Security Research
 
 <table>
 <tr>
-<td width="48%" valign="top">
+<td width="33%" align="center" valign="top">
 
-#### `>_ Security & Engineering`
-- 🔐 **Cybersecurity:** Network scanning, Wi-Fi reconnaissance, applied cryptography & Kali Linux workflows.
-- ⛓️ **Blockchain & Web3:** Decentralized vaults (`BlockVault`, `NoteVault-Web3`) & cryptographic integrity.
-- ⚙️ **Backend & APIs:** Python automation, PHP/Laravel RESTful CRUD APIs & MySQL architecture.
-- 🎨 **UI / Desktop:** Clean web interfaces, Figma prototypes & Python Tkinter apps.
+#### [🔍 BlockVault](https://github.com/kinza099/BlockVault)
 
-<br/>
+`Web3` · `Blockchain` · `HTML`
 
-#### `>_ Operator Info`
-- 📍 **Base:** Hyderabad, Sindh, Pakistan
-- 🔭 **Focus:** Information Security & Web3 Vaults
-- 📫 **Contact:** [kinzapython@gmail.com](mailto:kinzapython@gmail.com)
+Blockchain-inspired secure vault interface engineered for decentralized asset organization and modern Web3 workflows.
 
-<details>
-<summary><b>⚡ Click to Expand: Cyber & Web3 Arsenal</b></summary>
-<br/>
-
-- **Offensive / Recon:** `Wifi-scanner`, network diagnostics, Kali Linux
-- **Cryptography:** `Caesar-cipher`, hashing & secure vault design
-- **Web3:** `BlockVault`, `NoteVault-Web3`
-- **Backend & UI:** `laravel-crud-rest-api`, Python Tkinter, Figma
-
-</details>
+[Explore Repository »](https://github.com/kinza099/BlockVault)
 
 </td>
-<td width="52%" valign="middle" align="center">
+<td width="33%" align="center" valign="top">
 
-<img src="https://github-readme-stats.vercel.app/api?username=kinza099&show_icons=true&hide_border=true&bg_color=0A0E16&title_color=22D3EE&icon_color=10B981&text_color=CBD5E1&ring_color=22D3EE" alt="GitHub Stats" width="100%" />
+#### [🔐 NoteVault-Web3](https://github.com/kinza099/NoteVault-Web3)
 
-<br/>
+`JavaScript` · `Web3` · `Security`
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=kinza099&hide_border=true&background=0A0E16&ring=22D3EE&fire=10B981&currStreakLabel=22D3EE&sideLabels=CBD5E1&currStreakNum=E2E8F0&dates=64748B" alt="GitHub Streak" width="100%" />
+Decentralized Web3 note-keeping application focused on privacy-first storage and clean client-side architecture.
+
+[Explore Repository »](https://github.com/kinza099/NoteVault-Web3)
+
+</td>
+<td width="33%" align="center" valign="top">
+
+#### [📡 Wifi-scanner](https://github.com/kinza099/Wifi-scanner)
+
+`Python` · `Networking` · `Cyber`
+
+Lightweight Python wireless & network scanning utility built for local reconnaissance and network diagnostics.
+
+[Explore Repository »](https://github.com/kinza099/Wifi-scanner)
+
+</td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top">
+
+#### [🔑 Caesar-cipher](https://github.com/kinza099/Caesar-cipher)
+
+`Python` · `Cryptography`
+
+Classical encryption and decryption engine implementing shift-cipher logic for foundational cryptography practice.
+
+[Explore Repository »](https://github.com/kinza099/Caesar-cipher)
+
+</td>
+<td width="33%" align="center" valign="top">
+
+#### [⚙️ laravel-crud-rest-api](https://github.com/kinza099/laravel-crud-rest-api)
+
+`PHP` · `Laravel` · `MySQL`
+
+Clean RESTful CRUD API backend engineered with Laravel best practices, structured routing, and database persistence.
+
+[Explore Repository »](https://github.com/kinza099/laravel-crud-rest-api)
+
+</td>
+<td width="33%" align="center" valign="top">
+
+#### [🗣️ Text-to-speech-converter](https://github.com/kinza099/Text-to-speech-converter-in-python)
+
+`Python` · `Desktop` · `GUI`
+
+Interactive Python utility converting written text into spoken audio output with a clean desktop workflow.
+
+[Explore Repository »](https://github.com/kinza099/Text-to-speech-converter-in-python)
 
 </td>
 </tr>
@@ -78,46 +102,55 @@
 
 ---
 
-### 📌 Featured Cyber & Web3 Repositories
+### 🛡️ Focus & Capabilities
 
-<div align="center">
-
-<a href="https://github.com/kinza099/BlockVault">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=kinza099&repo=BlockVault&bg_color=0A0E16&title_color=22D3EE&icon_color=10B981&text_color=CBD5E1&border_color=1C2638" alt="BlockVault" />
-</a>
-<a href="https://github.com/kinza099/NoteVault-Web3">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=kinza099&repo=NoteVault-Web3&bg_color=0A0E16&title_color=22D3EE&icon_color=10B981&text_color=CBD5E1&border_color=1C2638" alt="NoteVault-Web3" />
-</a>
-
-<br/>
-
-<a href="https://github.com/kinza099/Wifi-scanner">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=kinza099&repo=Wifi-scanner&bg_color=0A0E16&title_color=10B981&icon_color=22D3EE&text_color=CBD5E1&border_color=1C2638" alt="Wifi-scanner" />
-</a>
-<a href="https://github.com/kinza099/laravel-crud-rest-api">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=kinza099&repo=laravel-crud-rest-api&bg_color=0A0E16&title_color=10B981&icon_color=22D3EE&text_color=CBD5E1&border_color=1C2638" alt="laravel-crud-rest-api" />
-</a>
-
-</div>
+| Domain | Focus Areas | Core Tools |
+| :--- | :--- | :--- |
+| **Cybersecurity** | Network Recon, Wi-Fi Scanning, Applied Cryptography | `Kali Linux`, `Python`, `Ciphers` |
+| **Blockchain & Web3** | Decentralized Vaults, Data Integrity, Web3 UIs | `JavaScript`, `HTML5`, `Web3` |
+| **Backend & APIs** | RESTful APIs, CRUD Systems, Relational Databases | `PHP`, `Laravel`, `Django`, `MySQL` |
+| **UI & Desktop** | Responsive Interfaces, Prototyping, Desktop GUIs | `Figma`, `CSS3`, `Tkinter` |
 
 ---
 
-### 🧰 Tech Stack & Languages
+### 📊 GitHub Stats & Activity
+
+<p>
+  <img src="https://komarev.com/ghpvc/?username=kinza099&label=Profile+views&color=0e75b6&style=flat" alt="Profile views" />
+</p>
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=py,php,laravel,js,html,css,mysql,django,c,cpp,kali,linux,git,github,figma,vscode&perline=8&theme=dark" alt="Tech Stack" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=kinza099&theme=radical&hide_border=true&background=0D1117" alt="GitHub Streak" />
 
 <br/><br/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kinza099&layout=compact&hide_border=true&bg_color=0A0E16&title_color=22D3EE&text_color=CBD5E1" alt="Top Languages" />
+<img height="175" src="https://github-readme-stats.vercel.app/api?username=kinza099&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub Stats" />
+<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kinza099&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Most Used Languages" />
 
 </div>
 
 ---
 
-<div align="center">
+### 🤝 Connect with Me
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:05070B,50:0A0E16,100:10B981&height=95&section=footer&text=Stay%20Secure%20%E2%80%A2%20Keep%20Building&fontSize=16&fontColor=CBD5E1&fontAlignY=70" width="100%" />
+<p>
+  <a href="https://www.linkedin.com/in/kinza099/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:kinzapython@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+  <a href="https://app.hackthebox.com/">
+    <img src="https://img.shields.io/badge/HackTheBox-141D2B?style=for-the-badge&logo=hackthebox&logoColor=9FEF00" alt="HackTheBox" />
+  </a>
+  <a href="https://twitter.com/">
+    <img src="https://img.shields.io/badge/Twitter-000000?style=for-the-badge&logo=x&logoColor=white" alt="Twitter" />
+  </a>
+</p>
 
-</div>
+### 🧰 Languages and Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=py,php,laravel,js,html,css,mysql,django,c,cpp,kali,linux,git,github,figma,vscode&perline=16&theme=dark" alt="Languages and Tools" />
+</p>
