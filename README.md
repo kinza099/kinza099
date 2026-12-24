@@ -29,15 +29,6 @@
   <img src="https://komarev.com/ghpvc/?username=kinza099&label=Views&color=0A0E16&style=for-the-badge" alt="Profile Views" />
 </p>
 
-<br/>
-
-<!-- GitHub Trophies (Pitch-Dark) -->
-<div align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=kinza099&theme=darkhub&no-frame=true&no-bg=true&margin-w=10&row=1&column=6" alt="GitHub Trophies" />
-  </a>
-</div>
-
 </div>
 
 ---
@@ -125,13 +116,7 @@
 
 ---
 
-### 📈 Contribution Activity
-
 <div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=kinza099&bg_color=0A0E16&color=22D3EE&line=10B981&point=22D3EE&area=true&hide_border=true" alt="Activity Graph" width="95%" />
-
-<br/><br/>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:05070B,50:0A0E16,100:10B981&height=95&section=footer&text=Stay%20Secure%20%E2%80%A2%20Keep%20Building&fontSize=16&fontColor=CBD5E1&fontAlignY=70" width="100%" />
 
