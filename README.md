@@ -196,27 +196,17 @@ Interactive Python utility converting written text into spoken audio output with
 ### 🤝 Connect with Me
 
 <p>
-  <a href="https://www.linkedin.com/in/kinza-bughio-782777279">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://kinza099.github.io/portfolio_kinza">
-    <img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=googlechrome&logoColor=22D3EE" alt="Portfolio" />
-  </a>
-  <a href="https://www.credly.com/users/kinza-bughio">
-    <img src="https://img.shields.io/badge/Credly-FF6B00?style=for-the-badge&logo=credly&logoColor=white" alt="Credly" />
-  </a>
-  <a href="mailto:kinzapython@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-  <a href="https://app.hackthebox.com/">
-    <img src="https://img.shields.io/badge/HackTheBox-141D2B?style=for-the-badge&logo=hackthebox&logoColor=9FEF00" alt="HackTheBox" />
-  </a>
+<a href="https://www.linkedin.com/in/kinza-bughio-782777279"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://kinza099.github.io/portfolio_kinza"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=googlechrome&logoColor=22D3EE" alt="Portfolio" /></a>
+<a href="https://www.credly.com/users/kinza-bughio"><img src="https://img.shields.io/badge/Credly-FF6B00?style=for-the-badge&logo=credly&logoColor=white" alt="Credly" /></a>
+<a href="mailto:kinzapython@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+<a href="https://app.hackthebox.com/"><img src="https://img.shields.io/badge/HackTheBox-141D2B?style=for-the-badge&logo=hackthebox&logoColor=9FEF00" alt="HackTheBox" /></a>
 </p>
 
 ### 🧰 Languages and Tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=py,php,laravel,js,html,css,mysql,django,c,cpp,kali,linux,git,github,figma,vscode&perline=16&theme=dark" alt="Languages and Tools" />
+  <img src="https://skillicons.dev/icons?i=bash,py,php,c,cpp,js,laravel,flask,django,fastapi,mysql,postgres,mongodb,sqlite,sklearn,pytorch,tensorflow,opencv,kali,linux,docker,nginx,git,github,html,css,bootstrap,tailwind,selenium,figma,ai,ps,java,matlab,xd,vscode&perline=12&theme=dark" alt="Languages and Tools" />
 </p>
 
 <br/>
