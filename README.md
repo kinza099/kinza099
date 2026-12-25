@@ -171,6 +171,14 @@ Interactive Python utility converting written text into spoken audio output with
 <img height="175" src="https://github-readme-stats.vercel.app/api?username=kinza099&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub Stats" />
 <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kinza099&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Most Used Languages" />
 
+<br/><br/>
+
+<img src="./contribution-graph.png" alt="Kinza Bughio's Contribution Graph" width="95%" />
+
+<br/><br/>
+
+<img src="./trophies.png" alt="My Trophies" width="95%" />
+
 </div>
 
 ---
