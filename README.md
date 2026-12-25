@@ -173,7 +173,7 @@ Interactive Python utility converting written text into spoken audio output with
 
 <br/><br/>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kinza099&theme=tokyo_night" alt="Kinza Bughio's Live Contribution Graph" width="95%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kinza099&theme=github_dark" alt="Kinza Bughio's Live Contribution Graph" width="95%" />
 
 <br/><br/>
 
