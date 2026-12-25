@@ -14,6 +14,15 @@
 
 *Building systems where security, blockchain, and clean engineering converge.*
 
+<p>
+  <a href="#about-me"><code>About</code></a> ·
+  <a href="#-flagship-projects--security-research"><code>Projects</code></a> ·
+  <a href="#-experience"><code>Experience</code></a> ·
+  <a href="#-certifications--achievements"><code>Certifications</code></a> ·
+  <a href="#-github-stats--activity"><code>Analytics</code></a> ·
+  <a href="#-connect-with-me"><code>Connect</code></a>
+</p>
+
 </div>
 
 ---
@@ -175,6 +184,11 @@ Interactive Python utility converting written text into spoken audio output with
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kinza099&theme=github_dark" alt="Kinza Bughio's Live Contribution Graph" width="95%" />
 
+<br/><br/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=kinza099&theme=github_dark" alt="Repos per Language" width="47%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=kinza099&theme=github_dark&utcOffset=5" alt="Productive Time (PKT)" width="47%" />
+
 </div>
 
 ---
@@ -204,6 +218,12 @@ Interactive Python utility converting written text into spoken audio output with
 <p>
   <img src="https://skillicons.dev/icons?i=py,php,laravel,js,html,css,mysql,django,c,cpp,kali,linux,git,github,figma,vscode&perline=16&theme=dark" alt="Languages and Tools" />
 </p>
+
+<br/>
+
+<div align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Daily Dev Quote" />
+</div>
 
 <br/>
 
