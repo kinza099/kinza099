@@ -105,6 +105,24 @@ Interactive Python utility converting written text into spoken audio output with
 
 ---
 
+### 💼 Experience
+
+| Role | Company | Period |
+| :--- | :--- | :--- |
+| **Blue Team Lead** | **Rynex Technologies** *(Remote — Defensive Security)* | Jul 2026 – Aug 2026 |
+| **PHP Laravel Intern** | **Icreativez Technologies** *(Web Development)* | Aug 2024 – Oct 2024 |
+
+<details>
+<summary><b>📋 Experience Highlights</b></summary>
+<br/>
+
+- **Blue Team Lead — Rynex Technologies (`13 Jul – 24 Aug 2026`, Remote):** Led the Blue Team during a 6-week Cybersecurity Internship Program; worked on SOC operations, OSINT investigations, system hardening, firewall setup/management, and guided fellow interns.
+- **PHP Laravel Intern — Icreativez Technologies (`26 Aug – 26 Oct 2024`):** Built and maintained database-driven web applications using PHP, Laravel, RESTful APIs, Eloquent ORM, authentication workflows, and MySQL.
+
+</details>
+
+---
+
 ### 🛡️ Focus & Capabilities
 
 | Domain | Focus Areas | Core Tools |
