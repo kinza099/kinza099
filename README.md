@@ -2,6 +2,12 @@
 
 <img src="./banner.gif" alt="Kinza Bughio - Cybersecurity, Blockchain & Engineering" width="100%" />
 
+<br/>
+
+<a href="https://github.com/kinza099">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2600&pause=900&color=22D3EE&center=true&vCenter=true&width=760&lines=Blue+Team+Lead+%E2%80%A2+Cybersecurity+Analyst;Blockchain+%26+Web3+Builder+%E2%80%A2+Python+%26+Laravel;Securing+Systems+%26+Building+Decentralized+Apps" alt="Typing SVG" />
+</a>
+
 # Hi, I'm Kinza Bughio
 
 ### Cybersecurity Analyst · Blockchain & Web3 Builder · Python & Laravel Developer
@@ -194,3 +200,9 @@ Interactive Python utility converting written text into spoken audio output with
 <p>
   <img src="https://skillicons.dev/icons?i=py,php,laravel,js,html,css,mysql,django,c,cpp,kali,linux,git,github,figma,vscode&perline=16&theme=dark" alt="Languages and Tools" />
 </p>
+
+<br/>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:05070B,50:0A0E16,100:10B981&height=95&section=footer&text=Stay%20Secure%20%E2%80%A2%20Keep%20Building&fontSize=16&fontColor=CBD5E1&fontAlignY=70" width="100%" />
+</div>
