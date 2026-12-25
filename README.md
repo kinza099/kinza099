@@ -123,6 +123,22 @@ Interactive Python utility converting written text into spoken audio output with
 
 ---
 
+### 🏅 Certifications & Achievements
+
+- **Google Cybersecurity Professional Certificate** — *05/2023*
+- **Sindh Blockchain Skills Development Initiative (SBSDI)** — *Sindh Higher Education Commission* *(07/2026 – 11/2026)*
+- **Software Engineer (Role Certification)** — *HackerRank* *(12/2026 · ID: `15C5E661B41E`)*
+- **Introduction to Critical Infrastructure Protection (ICIP)** — *OPSWAT Academy* *(09/2025)*
+- **Ethical Hacking Essentials (EHE)** — *EC-Council* *(01/2024)*
+- **Jr Penetration Tester · Pre Security · Introduction to Cyber Security** — *TryHackMe* *(09/2023 – 10/2023)*
+- **Web Development (3-Month Course)** — *MUET Jamshoro in collaboration with NAVTTC* *(02/2024 – 05/2024)*
+- **English Access Microscholarship Program** — *U.S. State Department* *(02/2019 – 01/2020)*
+- **Operating Systems Basics** — *12/2024*
+
+**Languages:** English *(Full Professional Proficiency)* · Urdu *(Native or Bilingual Proficiency)*
+
+---
+
 ### 🛡️ Focus & Capabilities
 
 | Domain | Focus Areas | Core Tools |
